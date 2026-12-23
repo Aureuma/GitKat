@@ -1,8 +1,8 @@
 [package]
 name = "gitkat-rewrite"
-version = "0.5.13"
+version = "0.5.14"
 edition = "2021"
-rust-version = "1.94"
+rust-version = "1.100"
 description = "GitKat git history rewrite engine built on gitoxide"
 license = "MIT"
 repository = "https://github.com/Aureuma/GitKat"
